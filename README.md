@@ -15,10 +15,9 @@ Project UAS: aplikasi web untuk mencatat barang inventaris, dibuat dengan PHP Na
 
 | Dokumen | Link |
 | --- | --- |
-| Video (maksimal 10 menit) | _isi link YouTube_ |
+| Video (maksimal 10 menit) | [https://youtu.be/eQBOzl086is](https://youtu.be/eQBOzl086is) |
 | Dokumentasi PDF | [docs/Dokumentasi-Inventaris-Barang.pdf](docs/Dokumentasi-Inventaris-Barang.pdf) |
 | Dokumentasi Word | [docs/Dokumentasi-Inventaris-Barang.docx](docs/Dokumentasi-Inventaris-Barang.docx) |
-| Demo aplikasi | _isi link web hosting_ |
 | Tutorial development | [Tutorial Develoment.md](Tutorial%20Develoment.md) |
 
 ### Akun aplikasi
