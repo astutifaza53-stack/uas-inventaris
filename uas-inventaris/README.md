@@ -6,10 +6,10 @@ Project UAS: aplikasi web untuk mencatat barang inventaris, dibuat dengan PHP Na
 
 | | |
 | --- | --- |
-| Nama | _Astuti_ |
-| NIM | _312510320_ |
-| Kelas | _I252A_ |
-| Mata kuliah | _Pemograman Web_ |
+| Nama | Astuti |
+| NIM | 312510320 |
+| Kelas | I252A |
+| Mata kuliah | Pemrograman Web |
 
 ## Dokumentasi dan demo
 

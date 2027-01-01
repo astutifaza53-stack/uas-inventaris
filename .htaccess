@@ -1,0 +1,11 @@
+# Meneruskan semua request ke folder public/.
+# File di luar public/ (.env, database.sql, app/, config/) jadi tidak bisa diakses dari browser.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Jika mod_rewrite mati, tolak akses daripada membocorkan isi folder.
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
